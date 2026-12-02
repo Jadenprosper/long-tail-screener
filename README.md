@@ -1,4 +1,4 @@
-# Long Tail Screener
+# Longview
 
 A read-only Solana long-tail token and pool screener built for the CoinGecko API x Superteam Long Tail hackathon (Trading track).
 
@@ -28,7 +28,7 @@ python3 -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-The demo attempts a fresh GeckoTerminal fetch on load and falls back to a dated embedded snapshot when the fetch is unavailable. The freshness state is shown in the interface.
+The demo opens on a dated embedded snapshot so the first screen is stable; tap "Fetch live data" to pull a fresh GeckoTerminal fetch. The freshness state (snapshot date or live) is shown in the interface.
 
 ## How CoinGecko API is used
 
