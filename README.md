@@ -2,7 +2,7 @@
 
 A read-only Solana long-tail token and pool screener built for the CoinGecko API x Superteam Long Tail hackathon (Trading track).
 
-Live demo: https://muse.ai/s/long-tail-screener-x0a6sxkvzxm6xjxb/tKivAQPMtD_KXF4-Rbu2vYk5Qj6gsa8SZh1PM1W3OQw
+Live demo: https://jadenprosper.github.io/long-tail-screener/
 
 ## Problem
 
