@@ -538,6 +538,15 @@
   .controls{top:118px}
   @media(max-width:640px){.controls{top:108px}}
   .in-page-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .cg-global{max-width:1380px;margin:0 auto;padding:10px 28px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  @media(max-width:640px){.cg-global{padding:8px 16px 0}}
+  .cg-attr{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.02em;color:var(--muted);line-height:1.4}
+  .cg-attr a{color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-2);font-weight:700}
+  .cg-attr a:hover{color:var(--mag-deep);text-decoration-color:var(--mag)}
+  .cg-inline{display:block;margin-top:10px}
+  .cg-poster{margin-top:14px;padding-top:10px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+  .cg-footer-line{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;color:var(--ink);margin:0 0 8px}
+  .cg-footer-line a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -566,6 +575,11 @@
     <button data-page-link="page-pools" aria-label="Page 2, Pools">2</button>
     <button data-page-link="page-more" aria-label="Page 3, Compare and Proof">3</button>
   </span>
+</div>
+
+<div class="cg-global" aria-label="Data attribution">
+  <span class="cg-attr"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></span>
+  <span class="cg-attr" style="font-size:10.5px">GeckoTerminal · Solana pools</span>
 </div>
 
 <div class="wrap">
@@ -624,6 +638,7 @@
         <span style="flex:1"></span>
         <a class="btn mag big hero-cta" id="seeBoardBtn" href="#page-pools" data-page-link="page-pools">See the board →</a>
       </div>
+      <div class="cg-poster"><span class="cg-attr"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></span><span class="cg-attr">Ribbon, score &amp; flags from this snapshot</span></div>
     </article>
 
     <div class="scroll-cue"><span class="arr" aria-hidden="true">→</span><span class="micro">Next page — the pools</span><span class="micro" id="cueSnap" style="margin-left:auto"></span></div>
@@ -648,6 +663,7 @@
       <p class="lede rv" style="--i:2">The nine highest Tail Scores in the trending snapshot, dealt onto the board. Colour is the band — <strong>magenta holds its depth, coral is where the traps live</strong>. Tap any card to put that pool on the ribbon.</p>
     </div>
     <div class="board-wrap rv" style="--i:3"><div class="board"><div class="board-grid" id="boardGrid"></div></div></div>
+    <span class="cg-attr cg-inline rv" style="--i:4"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></span>
   </section>
 
   <!-- ============ MAP ============ -->
@@ -661,6 +677,7 @@
       <svg id="scatter" viewBox="0 0 980 520" role="group" aria-label="Scatter map of pools by liquidity and 24 hour volume"></svg>
     </div>
     <p class="map-note rv" style="--i:4">Log–log axes. Dashed lines are turnover: <strong>1×</strong> and the <strong>5× churn line</strong> — above it, a pool trades five times its own depth a day. Dot colour follows the score band; ring = watched; double ring = selected. Tap any dot to select that pool.</p>
+    <span class="cg-attr cg-inline rv" style="--i:4"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></span>
     <div class="map-stats rv" style="--i:5" id="stats"></div>
     <section class="digest rv" style="--i:6" aria-label="Snapshot digest">
       <div class="digest-head">
@@ -669,6 +686,7 @@
       </div>
       <ul class="digest-grid" id="digestList"></ul>
       <p class="digest-note">Every line here is computed from the API fields in this snapshot — price change, volume, liquidity, transactions and trader counts. Nothing is forecast, and no number is invented. Re-check live before acting: long-tail pools move in minutes.</p>
+      <p class="cg-attr" style="margin:10px 0 0"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></p>
     </section>
   </section>
 
@@ -788,6 +806,7 @@
           </table>
           <div class="empty" id="empty" hidden>No pools match those filters. Loosen the liquidity or volume floor — the long tail is thin by definition.</div>
         </div>
+        <span class="cg-attr cg-inline"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></span>
         <section class="detail" id="detail" aria-label="Pool detail"></section>
       </main>
 
@@ -818,6 +837,7 @@
         <li><b>&gt;</b> 4 tracks: Consumer · AI Agents · Trading · Analytics</li>
       </ul>
       <p>This entry sits in Trading: bots, screeners and signals. Data is GeckoTerminal (CoinGecko) Solana data — see the freshness state in the header.</p>
+      <p style="opacity:1"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener" style="color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px">Data by Coingecko API</a></p>
     </aside>
   </section>
 
@@ -828,6 +848,7 @@
     </div>
     <div>
       <h3>Sources &amp; snapshot</h3>
+      <p class="cg-footer-line"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></p>
       <p id="sourceLine"></p>
       <p>Data: GeckoTerminal API (by CoinGecko) — <span class="mono">/networks/solana/trending_pools</span> and <span class="mono">/networks/solana/new_pools</span>. The page opens on the dated snapshot and never fetches or reloads on its own. Tap “Fetch live data” in the header to pull a fresh fetch; if that fails it stays on the snapshot and says so. Hackathon: <a href="https://superteam.fun/earn/hackathon/long-tail" target="_blank" rel="noopener">superteam.fun/earn/hackathon/long-tail</a>.</p>
     </div>
@@ -1861,7 +1882,8 @@ function renderCompare(){
     return '<div class="cmp-col" style="--i:'+ci+';--bandc:'+c+'"><h4>'+esc(p.pair)+'<span class="cs">'+s.total+'</span></h4><div style="font-size:12px;color:var(--faint);font-weight:700;margin-top:4px">'+esc(dexLabel(p.dex))+' · '+s.band+' band · '+esc(verdict(p).label.split(" — ")[0])+'</div><div class="cmp-rows">'+rowsHtml+'</div><div class="links" style="margin-top:14px"><button class="btn" data-cmpstage="'+p.pool+'">Put on ribbon ↑</button><button class="btn" data-cmpopen="'+p.pool+'">Full detail</button></div></div>';
   }).join("");
   panel.innerHTML='<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center"><h3 style="margin:0;font-size:17px">Side by side — '+pools.length+' pools</h3><button class="btn" id="closeCompare">Close ✕</button></div>'+
-    '<div class="cmp-grid" style="grid-template-columns:repeat('+pools.length+',1fr)">'+cols+'</div>';
+    '<div class="cmp-grid" style="grid-template-columns:repeat('+pools.length+',1fr)">'+cols+'</div>'+
+    '<p class="cg-attr" style="margin:12px 0 0"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></p>';
   if(window.innerWidth<900){ panel.querySelector(".cmp-grid").style.gridTemplateColumns="1fr"; }
   panel.classList.add("open");
   document.getElementById("closeCompare").addEventListener("click",function(){ panel.classList.remove("open"); });
@@ -1922,7 +1944,8 @@ function openDetail(addr, opts){
       '<div class="dcell"><div class="k">Unique traders 24h</div><div class="v">'+p.traders24.toLocaleString()+'</div></div>'+
     '</div>'+
     '<div class="addr rise-in" style="--i:4">Token&nbsp;&nbsp;'+p.token+'<br>Pool&nbsp;&nbsp;&nbsp;'+p.pool+'</div>'+
-    '<div class="links rise-in" style="--i:5"><a class="primary" href="'+gt+'" target="_blank" rel="noopener">Open on GeckoTerminal ↗</a><a href="https://solscan.io/token/'+p.token+'" target="_blank" rel="noopener">Token on Solscan ↗</a><a href="https://solscan.io/account/'+p.pool+'" target="_blank" rel="noopener">Pool on Solscan ↗</a><button class="btn" id="copyAddr">Copy token address</button><button class="btn" id="detailWatch">'+(watch[p.pool]?"★ Watching — tap to remove":"☆ Add to watchlist")+'</button><button class="btn" id="detailCompare">'+(inCmp?"✓ In compare tray":"＋ Add to compare")+'</button></div>';
+    '<div class="links rise-in" style="--i:5"><a class="primary" href="'+gt+'" target="_blank" rel="noopener">Open on GeckoTerminal ↗</a><a href="https://solscan.io/token/'+p.token+'" target="_blank" rel="noopener">Token on Solscan ↗</a><a href="https://solscan.io/account/'+p.pool+'" target="_blank" rel="noopener">Pool on Solscan ↗</a><button class="btn" id="copyAddr">Copy token address</button><button class="btn" id="detailWatch">'+(watch[p.pool]?"★ Watching — tap to remove":"☆ Add to watchlist")+'</button><button class="btn" id="detailCompare">'+(inCmp?"✓ In compare tray":"＋ Add to compare")+'</button></div>'+
+    '<p class="cg-attr rise-in" style="--i:6;margin:12px 0 0"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by Coingecko API</a></p>';
   var wasOpen=el.classList.contains("open");
   if(_detailAnimTimer){ clearTimeout(_detailAnimTimer); _detailAnimTimer=null; el.style.height=""; el.style.transition=""; el.style.opacity=""; }
   el.classList.add("open");
